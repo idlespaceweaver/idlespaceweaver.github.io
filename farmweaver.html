@@ -120,6 +120,15 @@
   .farmpage .btn.solid { background: #f2b33d; color: #1b2317; }
   .farmpage .btn.solid:hover { background: #ffd07a; }
   .farmpage .shots img { image-rendering: pixelated; }
+  .video { max-width: 760px; margin: 1.2rem auto 0; position: relative; aspect-ratio: 16 / 9;
+    border-radius: 14px; overflow: hidden; border: 1px solid #2b2752; background: #000; cursor: pointer; }
+  .video img, .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
+  .video .play { position: absolute; left: 50%; top: 50%; width: 84px; height: 84px; margin: -42px 0 0 -42px;
+    border-radius: 50%; background: rgba(18,16,42,0.82); border: 2px solid #fff; }
+  .video .play::after { content: ""; position: absolute; left: 33px; top: 24px;
+    border-left: 28px solid #fff; border-top: 18px solid transparent; border-bottom: 18px solid transparent; }
+  .video:hover .play { background: rgba(60,140,70,0.92); }
+  .videonote { font-size: 0.82rem; color: #b9b5d0; margin-top: 0.6rem; }
   .farmpage .farmintro { margin-top: 2rem; }
   .farmpage .farmintro .lede { margin: 0 auto 0.9rem; }
   .farmpage .woven .grid.four { grid-template-columns: repeat(4, 1fr); }
@@ -168,6 +177,18 @@
     <div class="shots"><figure><img loading="lazy" src="screenshots/farm/shot-1.jpg" alt="Grow crops and keep animals"><figcaption>Grow crops and keep animals</figcaption></figure><figure><img loading="lazy" src="screenshots/farm/shot-2.jpg" alt="Explore ten areas across one big island"><figcaption>Explore ten areas across one big island</figcaption></figure><figure><img loading="lazy" src="screenshots/farm/shot-3.jpg" alt="At night, mend the Frayed. No fighting, ever"><figcaption>At night, mend the Frayed. No fighting, ever</figcaption></figure><figure><img loading="lazy" src="screenshots/farm/shot-4.jpg" alt="Bring colour back to the five grey places"><figcaption>Bring colour back to the five grey places</figcaption></figure><figure><img loading="lazy" src="screenshots/farm/shot-5.jpg" alt="Meet the Keeper in the Autumn wood"><figcaption>Meet the Keeper in the Autumn wood</figcaption></figure><figure><img loading="lazy" src="screenshots/farm/shot-6.jpg" alt="Find all twelve threads"><figcaption>Find all twelve threads</figcaption></figure><figure><img loading="lazy" src="screenshots/farm/shot-7.jpg" alt="Go fishing all over the island"><figcaption>Go fishing all over the island</figcaption></figure><figure><img loading="lazy" src="screenshots/farm/shot-8.jpg" alt="Visit villages full of people"><figcaption>Visit villages full of people</figcaption></figure></div>
   </div>
 </section>
+
+<div class="wrap center" id="watch">
+  <h2 class="sec">Watch a playthrough</h2>
+  <p class="lede">The first minutes of Farmweaver, played from the start.</p>
+  <div class="video" role="button" tabindex="0" aria-label="Play the Farmweaver playthrough video"
+       onclick="this.innerHTML='<iframe src=&quot;https://www.youtube-nocookie.com/embed/DVro0rFCeiA?autoplay=1&quot; title=&quot;Farmweaver playthrough&quot; allow=&quot;autoplay; encrypted-media; picture-in-picture&quot; allowfullscreen></iframe>'"
+       onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
+    <img src="https://i.ytimg.com/vi/DVro0rFCeiA/hqdefault.jpg" alt="Farmweaver playthrough video" loading="lazy">
+    <span class="play"></span>
+  </div>
+  <p class="videonote">Opens YouTube when you press play.</p>
+</div>
 
 <div class="wrap center">
   <h2 class="sec">Free, with one optional purchase</h2>
