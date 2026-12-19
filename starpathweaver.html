@@ -136,6 +136,18 @@
   .spwpage .grid.four { grid-template-columns: repeat(4, 1fr); }
   .spwpage .shots figure { width: 400px; max-width: 84vw; }
   .spwpage .shots img { image-rendering: pixelated; }
+  .spwpage .video { margin: 1.2rem auto 0; position: relative; border-radius: 14px; overflow: hidden;
+    border: 1px solid #3a3470; background: #000; cursor: pointer; }
+  .spwpage .video img, .spwpage .video iframe { position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover; border: 0; }
+  .spwpage .video .play { position: absolute; left: 50%; top: 50%; width: 84px; height: 84px;
+    margin: -42px 0 0 -42px; border-radius: 50%; background: rgba(18,16,42,0.82); border: 2px solid #fff; }
+  .spwpage .video .play::after { content: ""; position: absolute; left: 33px; top: 24px;
+    border-left: 28px solid #fff; border-top: 18px solid transparent; border-bottom: 18px solid transparent; }
+  .spwpage .videonote { font-size: 0.82rem; color: #b9b5d0; margin-top: 0.6rem; }
+  .spwpage .video { max-width: 900px; aspect-ratio: 1920 / 886; border-color: #3a3470; }
+  .spwpage .video img { image-rendering: auto; }
+  .spwpage .video:hover .play { background: rgba(255,196,92,0.92); }
   @media (max-width: 1000px) { .spwpage .grid.four { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 760px) { .spwpage .grid.three { grid-template-columns: 1fr; } }
   @media (max-width: 600px) { .spwpage .grid.four { grid-template-columns: 1fr; } }
@@ -177,6 +189,18 @@
     <div class="shots"><figure><img loading="lazy" src="screenshots/spw/shot-1.jpg" alt="Every system has its own ores. Fill your hold and sell."><figcaption>Every system has its own ores. Fill your hold and sell.</figcaption></figure><figure><img loading="lazy" src="screenshots/spw/shot-2.jpg" alt="61 star systems, each with its own planets, moons, belts and ores."><figcaption>61 star systems, each with its own planets, moons, belts and ores.</figcaption></figure><figure><img loading="lazy" src="screenshots/spw/shot-3.jpg" alt="Your skills become thread. Weave it at the Loom for lasting power."><figcaption>Your skills become thread. Weave it at the Loom for lasting power.</figcaption></figure><figure><img loading="lazy" src="screenshots/spw/shot-4.jpg" alt="Scan the ground, name what you find, build outposts."><figcaption>Scan the ground, name what you find, build outposts.</figcaption></figure><figure><img loading="lazy" src="screenshots/spw/shot-5.jpg" alt="Trade, fight or explore across a galaxy of nine factions."><figcaption>Trade, fight or explore across a galaxy of nine factions.</figcaption></figure><figure><img loading="lazy" src="screenshots/spw/shot-6.jpg" alt="A rift into somewhere wrong. Rare goods, real danger."><figcaption>A rift into somewhere wrong. Rare goods, real danger.</figcaption></figure><figure><img loading="lazy" src="screenshots/spw/shot-7.jpg" alt="Traders, pirates and rivals get on with their lives around you."><figcaption>Traders, pirates and rivals get on with their lives around you.</figcaption></figure></div>
   </div>
 </section>
+
+<div class="wrap center" id="watch">
+  <h2 class="sec">Watch the trailer</h2>
+  <p class="lede">Real gameplay, straight from the game.</p>
+  <div class="video" role="button" tabindex="0" aria-label="Play the Starpathweaver trailer"
+       onclick="this.innerHTML='<iframe src=&quot;https://www.youtube-nocookie.com/embed/5zl4QNrLq0M?autoplay=1&quot; title=&quot;Starpathweaver trailer&quot; allow=&quot;autoplay; encrypted-media; picture-in-picture&quot; allowfullscreen></iframe>'"
+       onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
+    <img src="screenshots/spw/trailer.jpg" alt="Starpathweaver trailer" loading="lazy">
+    <span class="play"></span>
+  </div>
+  <p class="videonote">Opens YouTube when you press play.</p>
+</div>
 
 <div class="wrap center">
   <h2 class="sec">Free. No ads. No purchases.</h2>
