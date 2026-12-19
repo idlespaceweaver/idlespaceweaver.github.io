@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Community - CozySurvivalist Games</title>
-<meta name="description" content="Join the Discord for Idle Spaceweaver and Farmweaver, try new Idle Spaceweaver features early on the Android test track or TestFlight and report bugs straight to the developer.">
+<meta name="description" content="Join the Discord for Idle Spaceweaver, Farmweaver and StarpathWeaver, try new Idle Spaceweaver features early on the Android test track or TestFlight and report bugs straight to the developer.">
 <meta property="og:title" content="Community - CozySurvivalist Games">
-<meta property="og:description" content="Join the Discord for Idle Spaceweaver and Farmweaver, try new Idle Spaceweaver features early on the Android test track or TestFlight and report bugs straight to the developer.">
+<meta property="og:description" content="Join the Discord for Idle Spaceweaver, Farmweaver and StarpathWeaver, try new Idle Spaceweaver features early on the Android test track or TestFlight and report bugs straight to the developer.">
 <meta property="og:type" content="website">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -100,8 +100,11 @@
   .nav .sub a.on { color: #0c0a1e; background: #ffd98a; border-color: #ffd98a; }
   @media (max-width: 560px) {
     .nav { gap: 0.5rem; padding: 0.6rem 0.8rem; }
-    .nav .links { margin-left: 0; width: 100%; gap: 0.85rem; justify-content: space-between; }
-    .nav .links a { font-size: 0.8rem; }
+    .nav .links { margin-left: 0; width: 100%; gap: 0.6rem; justify-content: space-between; }
+    .nav .links a { font-size: 0.78rem; }
+    /* Four games-and-community links fill a phone row; the brand above
+       already goes home, so the Home link steps aside (19 Dec 2026). */
+    .nav .links a[href="index.html"] { display: none; }
     .nav .sub { justify-content: flex-start; }
   }
   footer { text-align: center; padding: 2.4rem 1.5rem 3rem; color: #8d89a8; font-size: 0.9rem;
@@ -112,7 +115,7 @@
 </style>
 </head>
 <body>
-<nav class="nav"><a class="brand" href="index.html">CozySurvivalist Games</a><span class="links"><a href="index.html">Home</a><a href="spaceweaver.html">Idle Spaceweaver</a><a href="farmweaver.html">Farmweaver</a><a href="testing.html" class="on">Community</a></span></nav>
+<nav class="nav"><a class="brand" href="index.html">CozySurvivalist Games</a><span class="links"><a href="index.html">Home</a><a href="spaceweaver.html">Idle Spaceweaver</a><a href="farmweaver.html">Farmweaver</a><a href="starpathweaver.html">StarpathWeaver</a><a href="testing.html" class="on">Community</a></span></nav>
 
 <section class="hero short">
   <h1>Community</h1>
@@ -121,7 +124,7 @@
 
 <div class="wrap center">
   <h2 class="sec">Start with the Discord</h2>
-  <p class="lede">One small, quiet server for Idle Spaceweaver and Farmweaver.
+  <p class="lede">One small, quiet server for Idle Spaceweaver, Farmweaver and StarpathWeaver.
     Updates for both games get posted there first and bug reports reach me
     directly. Anything new gets shown and picked apart
     before it ships. If you only do one thing, do this one.</p>
@@ -195,6 +198,6 @@
   </div>
 </section>
 
-<footer><div class="flinks"><a href="index.html">Home</a> &middot; <a href="spaceweaver.html">Idle Spaceweaver</a> &middot; <a href="farmweaver.html">Farmweaver</a> &middot; <a href="testing.html">Community</a> &middot; <a href="privacy.html">Idle Spaceweaver privacy</a> &middot; <a href="farmweaver-privacy.html">Farmweaver privacy</a></div><div>Questions? <a href="https://discord.gg/GpXwCG24Eg" target="_blank" rel="noopener">Ask on the Discord</a>.</div><div>&copy; 2026 Timothy Welch</div></footer>
+<footer><div class="flinks"><a href="index.html">Home</a> &middot; <a href="spaceweaver.html">Idle Spaceweaver</a> &middot; <a href="farmweaver.html">Farmweaver</a> &middot; <a href="starpathweaver.html">StarpathWeaver</a> &middot; <a href="testing.html">Community</a> &middot; <a href="privacy.html">Idle Spaceweaver privacy</a> &middot; <a href="farmweaver-privacy.html">Farmweaver privacy</a> &middot; <a href="starpathweaver-privacy.html">StarpathWeaver privacy</a></div><div>Questions? <a href="https://discord.gg/GpXwCG24Eg" target="_blank" rel="noopener">Ask on the Discord</a>.</div><div>&copy; 2026 Timothy Welch</div></footer>
 </body>
 </html>
